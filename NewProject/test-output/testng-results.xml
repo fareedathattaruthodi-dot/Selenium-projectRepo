@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-06T12:48:06 IST" name="Default suite" finished-at="2026-04-06T12:48:13 IST" duration-ms="7349">
+    <groups>
+    </groups>
+    <test started-at="2026-04-06T12:48:06 IST" name="Default test" finished-at="2026-04-06T12:48:13 IST" duration-ms="7349">
+      <class name="testScript.LoginTest">
+        <test-method is-config="true" signature="browserInitialisation()[pri:0, instance:testScript.LoginTest@2a3b5b47]" started-at="2026-04-06T12:48:06 IST" name="browserInitialisation" finished-at="2026-04-06T12:48:09 IST" duration-ms="2902" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserInitialisation -->
+        <test-method signature="verifyUserLoginWithValiedCredentials()[pri:0, instance:testScript.LoginTest@2a3b5b47]" started-at="2026-04-06T12:48:09 IST" name="verifyUserLoginWithValiedCredentials" finished-at="2026-04-06T12:48:13 IST" duration-ms="4383" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUserLoginWithValiedCredentials -->
+      </class> <!-- testScript.LoginTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
