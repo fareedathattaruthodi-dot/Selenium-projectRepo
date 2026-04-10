@@ -2,20 +2,30 @@
 <testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-04-06T12:48:06 IST" name="Default suite" finished-at="2026-04-06T12:48:13 IST" duration-ms="7349">
+  <suite started-at="2026-04-08T13:02:26 IST" name="Suite" finished-at="2026-04-08T13:02:33 IST" duration-ms="7620">
     <groups>
+      <group name="regression">
+        <method signature="LoginTest.verifyUserLoginWithValiedCredentials()[pri:0, instance:testScript.LoginTest@145f66e3]" name="verifyUserLoginWithValiedCredentials" class="testScript.LoginTest"/>
+      </group> <!-- regression -->
     </groups>
-    <test started-at="2026-04-06T12:48:06 IST" name="Default test" finished-at="2026-04-06T12:48:13 IST" duration-ms="7349">
+    <test started-at="2026-04-08T13:02:26 IST" name="Test" finished-at="2026-04-08T13:02:33 IST" duration-ms="7620">
       <class name="testScript.LoginTest">
-        <test-method is-config="true" signature="browserInitialisation()[pri:0, instance:testScript.LoginTest@2a3b5b47]" started-at="2026-04-06T12:48:06 IST" name="browserInitialisation" finished-at="2026-04-06T12:48:09 IST" duration-ms="2902" status="PASS">
+        <test-method is-config="true" signature="browserInitialisation(java.lang.String)[pri:0, instance:testScript.LoginTest@145f66e3]" started-at="2026-04-08T13:02:26 IST" name="browserInitialisation" finished-at="2026-04-08T13:02:30 IST" duration-ms="4498" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- browserInitialisation -->
-        <test-method signature="verifyUserLoginWithValiedCredentials()[pri:0, instance:testScript.LoginTest@2a3b5b47]" started-at="2026-04-06T12:48:09 IST" name="verifyUserLoginWithValiedCredentials" finished-at="2026-04-06T12:48:13 IST" duration-ms="4383" status="PASS">
+        <test-method signature="verifyUserLoginWithValiedCredentials()[pri:0, instance:testScript.LoginTest@145f66e3]" started-at="2026-04-08T13:02:30 IST" name="verifyUserLoginWithValiedCredentials" finished-at="2026-04-08T13:02:33 IST" duration-ms="3043" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyUserLoginWithValiedCredentials -->
       </class> <!-- testScript.LoginTest -->
-    </test> <!-- Default test -->
-  </suite> <!-- Default suite -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
 </testng-results>

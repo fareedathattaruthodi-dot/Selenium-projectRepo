@@ -5,8 +5,8 @@
     <classes>
       <class name="testScript.LoginTest">
         <methods>
-          <include name="browserInitialisation"/>
           <include name="verifyUserLoginWithValiedCredentials"/>
+          <include name="browserInitialisation"/>
         </methods>
       </class> <!-- testScript.LoginTest -->
     </classes>

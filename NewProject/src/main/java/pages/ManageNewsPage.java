@@ -31,5 +31,8 @@ public class ManageNewsPage {
 		saveButton.click();
 		return this;
 		}
+	public boolean isTextAreaVisible() {
+		return newsTextArea.isDisplayed();
+	}
 	
 }

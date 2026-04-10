@@ -2,9 +2,11 @@ package testScript;
 
 import java.io.IOException;
 
+import org.testng.Assert;
 import org.testng.annotations.Test;
 
 import automationCore.Base;
+import constants.Constant;
 import pages.HomePage;
 import pages.LoginPage;
 import pages.ManageNewsPage;
@@ -26,6 +28,8 @@ public class ManageNewsTest extends Base{
 	    String news=ExcelUtility.readStringData(1,0,"NewsSheet");
         managenewspage.enterNews(news);
 	    managenewspage.clickSaveNewsButton();
+	    boolean isAreaVisible=managenewspage.isTextAreaVisible();
+	    Assert.assertTrue(isAreaVisible,Constant.NEWSERROR);
 	    
 	    
 	    

@@ -11,7 +11,7 @@ import pages.LoginPage;
 import utilities.ExcelUtility;
 
 public class LoginTest extends Base {
-	@Test
+	@Test(groups={"regression","smoke"},retryAnalyzer=retry.Retry.class)
 	public void verifyUserLoginWithValiedCredentials() throws IOException {
 		String userNameValue=ExcelUtility.readStringData(0, 0,"ProjectSheet");
 		String passWordValue=ExcelUtility.readStringData(0, 1,"ProjectSheet");
@@ -22,7 +22,7 @@ public class LoginTest extends Base {
 		Assert.assertTrue(adminEnabled,Constant.INVALIEDINPUTDATASERROR );
 		
 	}
-	@Test
+	@Test(groups= {"regression"})
 	public void verifyUserLoginWithValiedUserNameAndInvaliedPassword() throws IOException {
 		String userNameValue=ExcelUtility.readStringData(1, 0, "ProjectSheet");
 		String passWordValue=ExcelUtility.readStringData(1, 1, "ProjectSheet");
